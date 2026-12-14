@@ -18,7 +18,7 @@ require (
 	github.com/tidwall/gjson v1.20.3
 	golang.org/x/net v0.62.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
